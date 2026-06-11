@@ -1,0 +1,23 @@
+My name is Zeinab Mohamed. I am a student at the Faculty of Computers and Artificial Intelligence at Cairo University.
+
+I am passionate about Artificial Intelligence, Machine Learning, Deep Learning, Natural Language Processing, and Computer Vision. I enjoy learning new technologies and applying them in real-world projects.
+
+I started my journey in data analysis through an internship at the National Telecommunication Institute (NTI), where I learned Excel, SQL, Power BI, Python and data visualization techniques. During the internship, I developed dashboards and worked on analyzing sales data.
+
+Later, I received a scholarship in AWS AI & Machine Learning through Udacity. During this program, I learned about machine learning workflows, model deployment, and cloud-based AI services.
+
+I have experience working with Python, SQL, Pandas, NumPy, Scikit-learn, TensorFlow, PyTorch, LangChain, and Hugging Face Transformers.
+
+I am particularly interested in Natural Language Processing and Large Language Models. I enjoy building AI-powered applications such as chatbots, recommendation systems, and retrieval-augmented generation systems.
+
+I have participated in Kaggle competitions and achieved the Competition Contributor rank. These experiences helped me improve my machine learning and problem-solving skills.
+
+In addition to technical activities, I have been involved in student organizations and volunteer activities. I helped organize the Cairo University Employment Fair, which focused on technology, career opportunities, and AI awareness.
+
+I also worked as a mathematics teaching assistant for two years, which improved my communication, teaching, and presentation skills.
+
+I was AI & ML instructor for 2 years at student activities
+
+My long-term goal is to become an AI Engineer specializing in Large Language Models, Generative AI, and intelligent systems that solve real-world problems.
+
+Outside of academics, I enjoy creating educational content, sharing knowledge on LinkedIn, and continuously learning about emerging AI technologies.

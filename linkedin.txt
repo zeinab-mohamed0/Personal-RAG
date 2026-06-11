@@ -1,0 +1,73 @@
+Name: Zeinab Mohamed
+
+Headline:
+Artificial Intelligence Student | AI Head @ SBS & Pascal | Machine Learning Enthusiast | NLP & Generative AI Learner
+
+About:
+Artificial Intelligence student at Cairo University with a strong interest in Machine Learning, Natural Language Processing, Deep Learning, and Generative AI. Passionate about building intelligent systems and applying AI technologies to solve real-world challenges.
+
+Education:
+Faculty of Computers and Artificial Intelligence
+Cairo University
+Bachelor's Degree in Artificial Intelligence
+
+Experience:
+
+AI Instructor
+- Developed a content and present a technical sessions
+- Mentored students and gave a feedback
+- Delivered explanations and educational support.
+- Developed strong communication and teaching skills.
+
+NTI Data Analysis Intern
+- Worked on data analysis projects.
+- Created dashboards and reports using Power BI.
+- Applied SQL and Excel for data processing and visualization.
+
+Projects:
+
+Guidey
+- AI-powered career guidance platform.
+- Provides career recommendations and learning roadmaps.
+- Tracks progress and suggests relevant opportunities.
+
+Toxic Content Classification
+- Built text classification systems using LSTM and DistilBERT.
+- Applied LoRA fine-tuning techniques.
+- Evaluated models using Accuracy, Precision, Recall, and F1-score.
+
+Personal RAG Chatbot
+- Developed a Retrieval-Augmented Generation system using LangChain and FAISS.
+- Built document retrieval pipelines using vector databases.
+- Integrated LLMs for question answering.
+
+Skills:
+- Python
+- SQL
+- Machine Learning
+- Deep Learning
+- NLP
+- Computer Vision
+- TensorFlow
+- PyTorch
+- LangChain
+- Hugging Face
+- Power BI
+- Data Analysis
+- Git
+- FastAPI
+
+Certifications:
+- AWS AI & Machine Learning Scholarship (Udacity)
+
+Languages:
+- Arabic (Native)
+- English (Professional)
+
+Interests:
+- Artificial Intelligence
+- Large Language Models
+- Generative AI
+- NLP
+- AI Education
+- Research and Innovation
